@@ -17,7 +17,8 @@ An end-to-end analysis of a 2-year retail sales dataset, done in Microsoft Excel
 
 | File | What it is |
 | --- | --- |
-| [`data/sales_clean_anonymised.csv`](data/business_sales_data.csv) | 1,499 cleaned sample orders, Jan 2024 – Dec 2025, one product per order. The name, email and phone columns are left out because the analysis doesn't need them, and sales reps are labelled `Rep_01`–`Rep_08`. |
+| [`data/business_sales_data.xlsx`](data/business_sales_data.xlsx) | The full Excel workbook: raw data, cleaned data, pivots, statistical tests, forecast, scenarios and charts. |
+| [`data/sales_clean.csv`](data/sales_clean.csv) | The cleaned order table as a plain CSV (1,499 orders). Used by the verify script. |
 | [`data/product_master.csv`](data/product_master.csv) | 23 products with category, list price and unit cost (used to calculate profit). |
 | [`docs/data_dictionary.md`](docs/data_dictionary.md) | What every column means. |
 
