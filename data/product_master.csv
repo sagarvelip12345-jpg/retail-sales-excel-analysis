@@ -1,0 +1,24 @@
+Product_ID,Product_Name,Category,List_Price,Unit_Cost
+P1001,Wireless Mouse,Electronics,799,520
+P1002,Mechanical Keyboard,Electronics,3499,2300
+P1003,USB-C Hub,Electronics,1899,1200
+P1004,Bluetooth Speaker,Electronics,2499,1650
+P1005,27-inch Monitor,Electronics,14999,11200
+P1006,Noise-Cancelling Headphones,Electronics,8999,6100
+P2001,Ergonomic Office Chair,Furniture,11999,7800
+P2002,Standing Desk,Furniture,18999,13000
+P2003,Bookshelf,Furniture,6499,4100
+P2004,Desk Lamp,Furniture,1299,750
+P3001,A4 Paper Ream,Stationery,349,240
+P3002,Gel Pen Pack (10),Stationery,199,110
+P3003,Spiral Notebook,Stationery,129,70
+P3004,Whiteboard Markers,Stationery,249,150
+P3005,Stapler,Stationery,299,180
+P4001,Running Shoes,Apparel,3999,2400
+P4002,Cotton T-Shirt,Apparel,699,350
+P4003,Denim Jacket,Apparel,2999,1700
+P4004,Sports Cap,Apparel,499,260
+P5001,Protein Powder 1kg,Health & Fitness,2299,1500
+P5002,Yoga Mat,Health & Fitness,999,520
+P5003,Dumbbell Set,Health & Fitness,3499,2200
+P5004,Fitness Tracker,Health & Fitness,4999,3300
