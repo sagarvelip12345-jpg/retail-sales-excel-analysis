@@ -53,9 +53,14 @@ The work follows four stages, each with its own report:
 - **Forecast:** the base-case model suggests about ₹8.55 million net revenue for 2026 (rough range ₹7.5–9.6 million). This is a straight-line projection from only 24 months.
 - **Scenarios:** in the modelled scenarios, capping discounts at 10% does not reduce profit unless more than about 27.8% of volume on the capped orders is lost. The volume-loss and recovery inputs are assumptions, not measured values.
 
-<!-- Add your charts here once they are uploaded to images/, for example:
-![Monthly net revenue](images/monthly_revenue.png)
--->
+## Charts
+
+![Net revenue by month, 2024 vs 2025](images/monthly_revenue.png)
+
+| | |
+| --- | --- |
+| ![Revenue and margin by category](images/category_revenue_margin.png) | ![Discount vs margin](images/discount_vs_margin.png) |
+| ![Product revenue Pareto](images/pareto_products.png) | ![Cancellation rate by category](images/cancellations_by_category.png) |
 
 ## How to reproduce
 
