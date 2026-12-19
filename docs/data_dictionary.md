@@ -1,4 +1,4 @@
-# Data dictionary: `data/sales_clean_anonymised.csv`
+# Data dictionary: `data/business_sales_data.csv`
 
 One row per order, one product per order. 1,499 rows. Dates are `YYYY-MM-DD`. Amounts are assumed INR. The data is a fictional sample made for a virtual internship project.
 Columns marked **(calc)** were calculated in Excel during the analysis (formulas are in the reports).
