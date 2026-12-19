@@ -1,0 +1,23 @@
+# Never commit raw or personal data
+*.xlsx
+*.xlsm
+*.xls
+raw/
+private/
+PRIVATE*/
+*_raw*.csv
+business_sales_data*.csv
+
+# Original Word reports contain screenshots of raw spreadsheets
+*.docx
+
+# Python / OS / editor
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+~$*
+.env
+*.key
+*.pem
