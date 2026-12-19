@@ -105,7 +105,7 @@ The dataset is fictional and was made for a virtual internship project. It conta
 
 ## License
 
-`TODO`: choose a licence for the code and documents (for example MIT), and a separate one for the sample data if you want to allow reuse. Without a licence file, others have no legal permission to reuse the repository.
+Released under the MIT licence. See LICENSE.
 
 ## Author
 
