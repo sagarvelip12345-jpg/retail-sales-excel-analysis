@@ -1,11 +1,11 @@
-"""Recompute the headline figures quoted in the reports from the cleaned, anonymised CSV.
+"""Recompute the headline figures quoted in the reports from the cleaned CSV.
 
 Run from the repository root:   python scripts/verify_headline_figures.py
 """
 from pathlib import Path
 import pandas as pd
 
-df = pd.read_csv(Path(__file__).resolve().parents[1] / "data" / "sales_clean_anonymised.csv")
+df = pd.read_csv(Path(__file__).resolve().parents[1] / "data" / "sales_clean.csv")
 
 net = df[df["Is_net"] == 1]                      # excludes Cancelled and Returned
 net_with_total = net[net["Total_Sales"].notna()]  # the 1,310-order analysis sample
