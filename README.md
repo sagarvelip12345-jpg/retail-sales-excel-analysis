@@ -80,7 +80,7 @@ python scripts/verify_headline_figures.py
 2. Add `data/product_master.csv` as a second sheet if you want to recalculate profit from unit cost.
 3. Follow the steps in the reports: pivots and charts (report 03), then the ToolPak tests, forecast and scenarios (report 04). Each section lists the formulas and menu paths used.
 
-The original Excel workbook (pivots, charts, scenarios) is not included in this repository. See [docs/data_dictionary.md](docs/data_dictionary.md) and the reports for how it was built.
+The full workbook is in data/business_sales_data.xlsx. Open it in Excel to see the pivots, charts and scenarios.
 
 ## Limitations
 
