@@ -110,4 +110,5 @@ Released under the MIT licence. See LICENSE.
 
 ## Author
 
-`TODO`: your name and link (for example LinkedIn).
+**Sagar Velip**
+🔗 [LinkedIn Profile] : https://www.linkedin.com/in/sagar-velip-7a289538b/
