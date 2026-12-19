@@ -75,7 +75,7 @@ python scripts/verify_headline_figures.py
 
 **Redo the Excel analysis:**
 
-1. Open `data/sales_clean_anonymised.csv` in Excel and turn it into a Table (Insert → Table).
+1. Open `data/business_sales_data.csv` in Excel and turn it into a Table (Insert → Table).
 2. Add `data/product_master.csv` as a second sheet if you want to recalculate profit from unit cost.
 3. Follow the steps in the reports: pivots and charts (report 03), then the ToolPak tests, forecast and scenarios (report 04). Each section lists the formulas and menu paths used.
 
